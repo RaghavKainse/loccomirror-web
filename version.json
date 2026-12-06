@@ -1,14 +1,14 @@
 {
-  "latest_version": "1.0.9",
+  "latest_version": "1.1.0",
   "min_version": "1.0.0",
-  "version": "1.0.9",
-  "apk_version": "1.0.9",
-  "download_url": "https://www.loccomirror.in/downloads/LoccoMirror_Setup_v1.0.9.exe",
-  "windows_url": "https://www.loccomirror.in/downloads/LoccoMirror_Setup_v1.0.9.zip",
-  "windows_exe_url": "https://www.loccomirror.in/downloads/LoccoMirror_Setup_v1.0.9.exe",
-  "github_download_url": "https://github.com/RaghavKainse/screenmirrorLoco/releases/download/v1.0.9/LoccoMirror_Setup_v1.0.9.exe",
+  "version": "1.1.0",
+  "apk_version": "1.1.0",
+  "download_url": "https://www.loccomirror.in/downloads/LoccoMirror_Setup_v1.1.0.exe",
+  "windows_url": "https://www.loccomirror.in/downloads/LoccoMirror_Setup_v1.1.0.zip",
+  "windows_exe_url": "https://www.loccomirror.in/downloads/LoccoMirror_Setup_v1.1.0.exe",
+  "github_download_url": "https://github.com/RaghavKainse/screenmirrorLoco/releases/download/v1.1.0/LoccoMirror_Setup_v1.1.0.exe",
   "apk_url": "https://www.loccomirror.in/downloads/LoccoMirror.apk",
-  "github_apk_url": "https://github.com/RaghavKainse/screenmirrorLoco/releases/download/v1.0.9/LoccoMirror.apk",
+  "github_apk_url": "https://github.com/RaghavKainse/screenmirrorLoco/releases/download/v1.1.0/LoccoMirror.apk",
   "fallback_apk_url": "https://raw.githubusercontent.com/RaghavKainse/screenmirrorLoco/main/apk/LoccoMirror.apk",
-  "release_notes": "• v1.0.9 Gallery-White Inflatable Editorial UI Redesign\n• Precision 30/60/90/120 FPS Frame Pacing & Low-Heat Mobile Engine\n• Instant Orientation Recovery & Anti-Shrink Layout Fix\n• Plug-and-Play Auto-Start Mirroring & Direct Admin Support Chat"
+  "release_notes": "• v1.1.0 5ms Ultra-Low-Latency Wi-Fi Mirroring Engine (WFV1 + WFA1 Audio/Video)\n• Zero Audio Jitter Adaptive Buffer + Auto PC LAN Discovery\n• Instant Landscape Rotation Recovery & 10+ Hr Anti-Freeze WakeLock Guard\n• Gallery-White Inflatable Editorial Android & Windows UI Redesign"
 }
